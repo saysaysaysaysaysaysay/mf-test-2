@@ -1,0 +1,27 @@
+{
+  "extends": ["stylelint-config-standard"],
+  "rules": {
+    "selector-class-pattern": [
+      "^[a-z][a-zA-Z]+$",
+      { "message": "Expected class selector to be camelCase." }
+    ],
+    "custom-property-pattern": [
+      "^[a-zA-Z0-9]+(-[a-zA-Z0-9]+)*$",
+      {
+        "message": "Expected kebab-case (can include camelCase)."
+      }
+    ]
+  },
+  "block-no-empty": true,
+  "color-no-invalid-hex": true,
+  "comment-no-empty": true,
+  "declaration-block-no-duplicate-properties": true,
+  "declaration-block-no-shorthand-property-overrides": true,
+  "declaration-no-important": [true, { "severity": "warning" }],
+  "no-duplicate-selectors": true,
+  "no-invalid-double-slash-comments": true,
+  "property-no-unknown": true,
+  "selector-pseudo-element-no-unknown": true,
+  "string-no-newline": true,
+  "unit-no-unknown": true
+}
